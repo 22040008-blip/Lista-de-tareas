@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Lista de tareas PWA</h1>
+        <form action="" class=" row g-3">
+            <div class=" col-sm-7">
+                <input type="text" placeholder="Agregar tareas" class="form-control taskInput">
+            </div>
+            <div class="col-sm">
+                <input type="button" value="Agregar" class="btn btn-primary" id="saveTask">
+            </div>
+            </form>
+            <div class="alert alert-danger d-none" role="alert" id="alert">
+                ingresa un valor valido
+            
+            </div>
+            <div id="listContainer"> 
+
+            </div>
+        <main>
+
+        </main>
+        <script src="https://code.jquery.com/jquery-3.7.1.js"
+            integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+        <script src="js/mani.js"></script>
+        <script src="js/notify.js"></script>
+</body>
+
+</html>
